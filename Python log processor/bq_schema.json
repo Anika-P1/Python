@@ -1,0 +1,11 @@
+[
+  { "name": "host", "type": "STRING", "mode": "NULLABLE" },
+  { "name": "ident", "type": "STRING", "mode": "NULLABLE" },
+  { "name": "authuser", "type": "STRING", "mode": "NULLABLE" },
+  { "name": "time", "type": "TIMESTAMP", "mode": "NULLABLE" },
+  { "name": "method", "type": "STRING", "mode": "NULLABLE" },
+  { "name": "path", "type": "STRING", "mode": "NULLABLE" },
+  { "name": "protocol", "type": "STRING", "mode": "NULLABLE" },
+  { "name": "status", "type": "INTEGER", "mode": "NULLABLE" },
+  { "name": "size", "type": "INTEGER", "mode": "NULLABLE" }
+]
